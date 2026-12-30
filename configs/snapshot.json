@@ -1,0 +1,46 @@
+{
+  "files": {
+    "config.json": {
+      "bytes": 1975,
+      "git_blob": "4ade646f7e8a5760cc0d52218c0ab84dba62166b",
+      "sha256": "f7f31fbb4b2342529021c8dc31046cd7d0d431a7a818330cc9d5439631abe628"
+    },
+    "model-00001-of-00002.safetensors": {
+      "bytes": 4988040656,
+      "git_blob": "de6f21663a08cae3fa94dafb944f2c60029451d6",
+      "sha256": "ea31b7e8f6c668eef25c06156a5d3d4640a23491094c8dbeb87a280adb0871e1"
+    },
+    "model-00002-of-00002.safetensors": {
+      "bytes": 240677640,
+      "git_blob": "fb35df1026385565502728eb3afc9ab53cc0d58f",
+      "sha256": "866a2e15d8581b908b26444008f724e0d69fa686f3b9a510ea101950d184339b"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 25043,
+      "git_blob": "d6118578c80539ed8f67f92e711b5ca61c7d2a47",
+      "sha256": "126fe2eab6268ca0a832a0811fbdbd647e8b479612eca1ca409414918eec1e1e"
+    },
+    "special_tokens_map.json": {
+      "bytes": 636,
+      "git_blob": "8d6368f7e735fbe4781bf6e956b7c6ad0586df80",
+      "sha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351"
+    },
+    "tokenizer.json": {
+      "bytes": 34362429,
+      "git_blob": "55fbda7411a5eb9973350fb98651bf5b8e037bfc",
+      "sha256": "7794135caa3ea73918949c902a781cc61dab674a4b59c17d85931c77c1114cbd"
+    },
+    "tokenizer.model": {
+      "bytes": 4241003,
+      "git_blob": "796efe9ab515c15e146ce7588e6d7b9b8134dbf8",
+      "sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2"
+    },
+    "tokenizer_config.json": {
+      "bytes": 46437,
+      "git_blob": "4d625a54ce31c6629f25dadcc7d878e771b40ef7",
+      "sha256": "9546baec0dfefec0e29873edea9488ecde153f846e18c06ea48cb44587bf408f"
+    }
+  },
+  "repo": "PhatcatDK/t5gemma-2b-2b-ul2-encoder-only",
+  "revision": "724f14e4ac3ca7df747ec8738ac56816430bddd9"
+}

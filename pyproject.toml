@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hippo-encoder"
+version = "2.0.0.dev0"
+description = "Source-only, variable-length proposition encoder"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy", "scipy", "torch", "safetensors", "transformers>=4.57.3", "tokenizers",
+]
+
+[project.optional-dependencies]
+source = ["pyarrow"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.setuptools.package-data]
+hippo_encoder_v2 = ["runtime/*.cpp", "runtime/CMakeLists.txt", "runtime/README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["python/hippo_encoder_v2"]
+pythonpath = ["python"]
